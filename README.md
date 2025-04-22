@@ -44,14 +44,16 @@ better. By randomly assigning users to different groups, we can control for
 confounding variables and isolate the **treatment effect**.
 
 In both datasets, we apply:
-- **Statistical hypothesis testing** (t-tests, chi-square, binomial tests)
+- **Statistical hypothesis testing** (t-tests, chi-square, ...)
 - **Confidence interval estimation**
 - **Sample Ratio Mismatch (SRM) diagnostics**
 - **Data visualization for comparison**
 
 ## Setting Up the Local Environment
 
-To avoid installing the Python interpreter globally on your computer, you can use a virtual environment. Follow these steps to create and use a virtual environment:
+To avoid installing the Python interpreter globally on your computer,
+you can use a virtual environment. Follow these steps to create and
+use a virtual environment:
 
 ### 1. Install `virtualenv`
 
