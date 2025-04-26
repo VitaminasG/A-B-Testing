@@ -121,5 +121,5 @@ To use Jupyter Notebook, follow these steps:
 2. Run the Streamlit app:
 
 ```bash
-  streamlit run dasboard.py
+  streamlit run dashboard.py
 ```
