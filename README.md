@@ -23,19 +23,6 @@ a **fast food marketing campaign** and a **mobile game player experiment**.
 Both experiments aim to test whether specific interventions (marketing strategies or game
 design changes) significantly affect user behavior.
 
-## Datasets Overview
-
-### 1. Fast Food Marketing Campaign A/B Test
-
-This dataset comes from a simulated fast food marketing experiment that tests the 
-effectiveness of **three different promotional plans**.
-
-### 2. Cookie Cats A/B Test
-
-This dataset is derived from the mobile game **Cookie Cats**, where developers 
-tested a change in game design: the placement of a **gate** that blocks player 
-progress until a task is completed.
-
 ## Why A/B Testing?
 
 A/B testing (also known as split testing) is a powerful statistical method for
@@ -48,6 +35,19 @@ In both datasets, we apply:
 - **Confidence interval estimation**
 - **Sample Ratio Mismatch (SRM) diagnostics**
 - **Data visualization for comparison**
+
+## Datasets Overview
+
+### 1. Fast Food Marketing Campaign A/B Test
+
+This dataset comes from a simulated fast food marketing experiment that tests the 
+effectiveness of **three different promotional plans**.
+
+### 2. Cookie Cats A/B Test
+
+This dataset is derived from the mobile game **Cookie Cats**, where developers 
+tested a change in game design: the placement of a **gate** that blocks player 
+progress until a task is completed.
 
 ## Setting Up the Local Environment
 
