@@ -1,11 +1,9 @@
-# DS.v3.2.2.5
+## Why A/B Testing?
 
-## A/B Testing Overview
-
-A/B testing is a fundamental tool for data-driven decision-making across many industries. 
-It allows businesses to compare the performance of two or more strategies and identify 
-which one delivers the best results. By running A/B tests, companies can avoid costly 
-mistakes and optimize their efforts before fully committing to a single approach.
+A/B testing (also known as split testing) is a powerful statistical method for
+comparing two or more versions of a product or service to determine which performs
+better. By randomly assigning users to different groups, we can control for 
+confounding variables and isolate the **treatment effect**.
 
 ### Application in Marketing
 
@@ -16,27 +14,14 @@ In marketing, A/B testing is widely used to refine and improve key elements such
  - Enhancing product recommendations on websites 
  - And many other use cases
 
-# A/B Testing Project: Fast Food Marketing & Cookie Cats
+## Datasets Overview
+
+### A/B Testing Projects: Fast Food Marketing & Cookie Cats
 
 This project showcases A/B testing analysis on two distinct datasets from different domains:
 a **fast food marketing campaign** and a **mobile game player experiment**. 
 Both experiments aim to test whether specific interventions (marketing strategies or game
 design changes) significantly affect user behavior.
-
-## Why A/B Testing?
-
-A/B testing (also known as split testing) is a powerful statistical method for
-comparing two or more versions of a product or service to determine which performs
-better. By randomly assigning users to different groups, we can control for 
-confounding variables and isolate the **treatment effect**.
-
-In both datasets, we apply:
-- **Statistical hypothesis testing** (t-tests, chi-square, ...)
-- **Confidence interval estimation**
-- **Sample Ratio Mismatch (SRM) diagnostics**
-- **Data visualization for comparison**
-
-## Datasets Overview
 
 ### 1. Fast Food Marketing Campaign A/B Test
 
